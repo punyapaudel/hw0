@@ -4,6 +4,8 @@
 *sugar
 *tea
 *milk
+*cinnamo
+*ginger
 ## Instructions
 *put half cup of water and half cup of milk in a pot
 *put the pot in oven
