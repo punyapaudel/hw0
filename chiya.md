@@ -3,4 +3,5 @@
 *water
 *sugar
 *tea
+*milk
 ## Instructions
